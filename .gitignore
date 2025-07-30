@@ -1,0 +1,25 @@
+# .gitignore (in AgroSage_AI_Plus/)
+
+# Virtual environment files (even if using edi_env, it's good practice for other local venvs)
+venv/
+.venv/
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# IDE-specific files (VS Code)
+.vscode/
+
+# Operating System specific files
+.DS_Store    # macOS
+Thumbs.db    # Windows
+
+# Sensitive credentials and environment variables
+.env
+backend/credentials/
+
+# Large or generated data/model files (uncomment if you want to ignore them)
+# backend/models/*.joblib
+# backend/models/*.h5
+# backend/data/*.csv
